@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f0c" />
+    <title>MH Intelligence 1.1</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="app-title">
+        <div class="eyebrow">1.1 / FASE 1</div>
+        <h1 id="app-title">MH INTELLIGENCE</h1>
+        <p class="subtitle">Núcleo mínimo verificable: datos locales, API real y feed visible.</p>
+        <div id="status-pill" class="status-pill status-idle">Estado: REPOSO</div>
+      </section>
+      <section class="engine-panel" aria-labelledby="engine-title">
+        <h2 id="engine-title">ESTADO DEL MOTOR</h2>
+        <dl>
+          <div><dt>Última actualización</dt><dd id="server-timestamp">Sin actualización todavía</dd></div>
+          <div><dt>Request ID</dt><dd id="request-id">Sin request todavía</dd></div>
+        </dl>
+        <p id="error-message" class="error-message" hidden></p>
+        <button id="refresh-button" class="refresh-button" type="button">ACTUALIZAR</button>
+      </section>
+      <section class="feed" aria-labelledby="feed-title">
+        <h2 id="feed-title">FEED DE INTELIGENCIA</h2>
+        <p class="demo-note">Datos locales DEMO. No son noticias reales actuales.</p>
+        <div id="cards" class="cards"></div>
+      </section>
+    </main>
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>
