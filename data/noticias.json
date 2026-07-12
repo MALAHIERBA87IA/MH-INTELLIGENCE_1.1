@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-001",
+    "title": "DEMO LOCAL: Señal de prueba sobre asistentes de IA",
+    "source": "MH Intelligence / Datos locales DEMO",
+    "publishedAt": "2026-01-10T09:00:00.000Z",
+    "summary": "Registro de ejemplo para comprobar que el backend lee data/noticias.json y el frontend renderiza una tarjeta visible. No representa una noticia real actual."
+  },
+  {
+    "id": "demo-002",
+    "title": "DEMO LOCAL: Herramientas emergentes en observación",
+    "source": "MH Intelligence / Datos locales DEMO",
+    "publishedAt": "2026-01-11T12:30:00.000Z",
+    "summary": "Entrada temporal usada únicamente para validar el flujo datos → API → interfaz → actualización real."
+  },
+  {
+    "id": "demo-003",
+    "title": "DEMO LOCAL: Núcleo mínimo de inteligencia operativo",
+    "source": "MH Intelligence / Datos locales DEMO",
+    "publishedAt": "2026-01-12T16:45:00.000Z",
+    "summary": "Dato de prueba para demostrar varias tarjetas sin implementar análisis, briefing, filtros, scraping ni automatizaciones."
+  }
+]
